@@ -1,0 +1,24 @@
+{
+  "name": "ai-math",
+  "version": "1.0.0",
+  "description": "AI 수학 놀이터 — 인공지능 속 수학을 시뮬레이터로 만져 보는 고등학생용 학습 앱",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build && node tools/check-dist.mjs",
+    "preview": "vite preview",
+    "test": "node test/run.mjs",
+    "check:syntax": "node tools/check-syntax.mjs"
+  },
+  "devDependencies": {
+    "vite": "^8.2.2",
+    "vite-plugin-singlefile": "^2.3.3"
+  },
+  "dependencies": {
+    "katex": "^0.16.22",
+    "three": "^0.181.0"
+  }
+}
